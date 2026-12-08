@@ -84,9 +84,6 @@ Generation codes in `Diet`:
 - `F<k>N`: the k-th generation on *Novosphingobium*.
 - `F<k>R<j>`: the j-th generation back on *E. coli* after k generations on *Novosphingobium*.
 
-
-`notebooks/main_exp.ipynb` shows every file.
-
 ### `data/posteriors/`: the posteriors of the paper
 
 These are ArviZ InferenceData files (NetCDF) with the posterior, sample statistics and observed data of every model.
