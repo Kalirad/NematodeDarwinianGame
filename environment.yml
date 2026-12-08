@@ -1,0 +1,19 @@
+name: ppa-darwinian-game
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy=1.17
+  - pandas=3.0
+  - matplotlib=3.11
+  - seaborn=0.13
+  - pymc=5.22
+  - pytensor=2.30
+  - arviz=0.23
+  - xarray
+  - h5netcdf
+  - jupyterlab
+  - ipykernel
+  - nbformat
+  - nbconvert
