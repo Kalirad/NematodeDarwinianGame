@@ -58,7 +58,7 @@ the paper are in `cluster/results/` (see `cluster/README.md`). The notebooks dra
 │   ├── exp_stats.py          data loaders, PyMC models, Savage-Dickey Bayes factors, power analysis
 │   ├── exp_figures.py        Bayes-factor tables and the panels of Figs. 5, 6
 │   └── si_reports.py         model diagrams, trace plots and posterior summary tables (Supp. Figs. 3-13)
-├── cluster/                  sweep behind Fig. 3g / Supp. Fig. 2; results/ holds its output
+├── cluster/                  sweep behind Fig. 3g / Supp. Fig. 2
 ├── data/
 │   ├── experimental/         raw experimental counts (CSV)
 │   ├── posteriors/           MCMC posteriors used in the paper (ArviZ NetCDF)
